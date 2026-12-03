@@ -674,6 +674,82 @@
       flex: 1;
     }
 
+    /* Classic 3-Column Wholesale Category Overlay Cards (Preserved from rattanaa.com) */
+    .classic-categories-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .classic-cat-card {
+      position: relative;
+      aspect-ratio: 4 / 3.6;
+      overflow: hidden;
+      display: flex;
+      align-items: flex-end;
+      background-color: #3d3934;
+    }
+
+    .classic-cat-card img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 380ms ease;
+    }
+
+    .classic-cat-card:hover img {
+      transform: scale(1.04);
+    }
+
+    .classic-cat-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(28, 25, 22, 0.28) 0%, rgba(28, 25, 22, 0.72) 100%);
+    }
+
+    .classic-cat-card__content {
+      position: relative;
+      z-index: 2;
+      padding: 26px 24px;
+      color: #ffffff;
+      width: 100%;
+    }
+
+    .classic-cat-card__content h3 {
+      color: #ffffff;
+      font-size: 22px;
+      margin-bottom: 8px;
+    }
+
+    .classic-cat-card__content p {
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.9);
+      margin-bottom: 18px;
+      line-height: 1.5;
+    }
+
+    .btn--white-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 40px;
+      padding: 8px 20px;
+      border: 1.5px solid #ffffff;
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.06);
+      transition: background-color 180ms ease, color 180ms ease;
+    }
+
+    .btn--white-outline:hover {
+      background: #ffffff;
+      color: var(--text-primary);
+    }
+
     /* 7. Why Global Buyers Choose Us (Matches rattanaa.com clean 2 + 2 + 1 centered icon list) */
     .why-grid {
       display: grid;
@@ -1035,6 +1111,7 @@
       .partnerships-grid,
       .process-grid,
       .dining-grid,
+      .classic-categories-grid,
       .why-grid,
       .blog-grid,
       .form-grid,
@@ -1362,6 +1439,46 @@
             </div>
           </article>
         </div>
+
+        <!-- Existing Classic Wholesale Categories (Preserved from rattanaa.com) -->
+        <div class="chairs-heading-row" style="margin-top: 52px;">
+          <div>
+            <span class="eyebrow" style="margin-bottom: 4px;">Products</span>
+            <h3 style="margin-bottom: 4px;">All Wholesale Product Categories</h3>
+            <p class="lead" style="font-size: 15px;">
+              Crafted by hand, inspired by nature, and made for international standards. All products can be customized in size, color tone, weave style, and finishing based on your brand needs.
+            </p>
+          </div>
+        </div>
+
+        <div class="classic-categories-grid">
+          <article class="classic-cat-card">
+            <img src="./photorealistic_v3/05_lunara_oval_dining_set_editorial.jpg" alt="Kubu Rattan Home Decor collection" loading="lazy" />
+            <div class="classic-cat-card__content">
+              <h3>Kubu Rattan Home Decor</h3>
+              <p>Storage Baskets, Planter, Decorative Vase</p>
+              <a href="#inquiry" class="btn--white-outline" data-product="Kubu Rattan Home Decor">View Collection</a>
+            </div>
+          </article>
+
+          <article class="classic-cat-card">
+            <img src="./photorealistic_v3/07_lunara_hero_dining_set_editorial.jpg" alt="Rattan Furniture collection" loading="lazy" />
+            <div class="classic-cat-card__content">
+              <h3>Rattan Furniture</h3>
+              <p>Arm Chairs, Dining Chairs, Sofa</p>
+              <a href="#inquiry" class="btn--white-outline" data-product="Rattan Furniture">View Collection</a>
+            </div>
+          </article>
+
+          <article class="classic-cat-card">
+            <img src="./photorealistic_v3/06_lunara_rectangle_dining_set_editorial.jpg" alt="Rattan Handicraft collection" loading="lazy" />
+            <div class="classic-cat-card__content">
+              <h3>Handicraft</h3>
+              <p>Side Table, Accessories, Storage &amp; Organizer</p>
+              <a href="#inquiry" class="btn--white-outline" data-product="Handicraft">View Collection</a>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -1445,6 +1562,9 @@
                   <option value="Woven Shell Armchair">Woven Shell Armchair</option>
                   <option value="Arvena Curve Armchair">Arvena Curve Armchair</option>
                   <option value="Cirebon Looped Armchair">Cirebon Looped Armchair</option>
+                  <option value="Kubu Rattan Home Decor">Kubu Rattan Home Decor</option>
+                  <option value="Rattan Furniture">Rattan Furniture</option>
+                  <option value="Handicraft">Handicraft</option>
                   <option value="Custom OEM / Hospitality Project">Custom OEM / Hospitality Project</option>
                 </select>
               </div>
